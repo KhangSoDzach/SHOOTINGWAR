@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: d9fdc6c70165b39478a309457b30e70d
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - bullet: {fileID: 8682225037443286472, guid: 2eb7f011f2e08f34ca117743a6e0fad7, type: 3}
+  - bulletParent: {instanceID: 0}
+  - anim: {instanceID: 0}
+  - boss: {instanceID: 0}
+  - shootEffect: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
